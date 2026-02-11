@@ -1,0 +1,8 @@
+{
+  "name": "CricPro MVP - Bangalore Edition",
+  "description": "A high-performance preparation and tracking app for professional cricketers, featuring Bangalore vs Mumbai match prep and AI-driven performance insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
